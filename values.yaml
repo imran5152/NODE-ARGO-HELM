@@ -3,7 +3,7 @@ replicaCount: 2
 
 image:
   repository: imran5152/node-app
-  tag: "7a00552beaae23a5a9d2cb2b85f7e0545cb9e222"
+  tag: "4eca76ef9be394be6482174d9a0da9d8babf1a2b"
   pullPolicy: Always
 
 service:
