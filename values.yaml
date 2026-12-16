@@ -1,0 +1,14 @@
+
+replicaCount: 2
+
+image:
+  repository: imran5152/node-app
+  tag: "latest"
+  pullPolicy: Always
+
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 3000
+
+containerPort: 3000
